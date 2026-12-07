@@ -13,6 +13,10 @@
 ---
 
 <div align="center">
+  
+<img src="Untitled1143_20261207200952.png" width="100%">
+
+<br>
 
 ## Ⅰ. MY WORDS
 
